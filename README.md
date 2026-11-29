@@ -13,6 +13,10 @@ The project is intended for lawful RF engineering, lab validation, education, sp
 
 ![SDR-Shark public Docker demo frequency-hopping signal](docs/media/sdr-shark-demo.gif)
 
+SDR-Shark is part of the [RTG Spectrum](https://rtgspectrum.com/) RF sensing platform. **[Product page →](https://rtgspectrum.com/sdr-shark/)** · **[Commercial use or integration →](https://rtgspectrum.com/contact/?topic=SDR%20prototype&source=github-sdr-shark)**
+
+> Need to know which wireless devices are around you and what changed, with evidence? See [RF Sentinel](https://github.com/rtg-engineering/rf-sentinel), and the commercial [RF Sentinel SDK](https://rtgspectrum.com/rf-sentinel/sdk/) for C, C++, Python and Rust.
+
 ## Public Demo Mode
 
 SDR-Shark includes a hardware-free public demo that generates deterministic synthetic IQ replay data locally. The demo is public-safe: it shows a stationary receiver watching a Bluetooth-like frequency-hopping emitter move across the passband, along with tones, moving noise floor, and burst activity, without committing real RF captures or requiring SDR hardware.
@@ -450,3 +454,5 @@ SDR-Shark is source-available for personal, educational, research, evaluation,
 and other non-commercial use. See [`LICENSE`](LICENSE) for the authoritative
 license terms, commercial-use restrictions, third-party-material notes, and
 permission requirements.
+
+Commercial use requires permission from RTG LLC. [Contact RTG about commercial licensing or integration](https://rtgspectrum.com/contact/?topic=SDR%20prototype&source=github-sdr-shark).
