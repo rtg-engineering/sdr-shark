@@ -37,3 +37,6 @@ backend/.venv
 .venv/
 sdr-gateway/
 .demo/
+
+# Large local datasets are not stored in this repository
+data/data_dict.pkl
